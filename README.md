@@ -17,6 +17,8 @@ Platform: UNISOC UD710
 | :-: | :-: | :-: |
 | [android_9_uboot_UD710](https://github.com/iflytek/Kernel_OpenSource/tree/android_9_uboot_UD710) / [android_9_kernel_UD710](https://github.com/iflytek/Kernel_OpenSource/tree/android_9_kernel_UD710) | A10, C10, C10 Pro, C10S, P30, Q20, Q30, S30, X2 Pro, X3 Pro | MOCORDROID9.0_Trunk_19B_ROC1_ORCA_W20.51.4 |
 | [android_9_uboot_UD710_T10](https://github.com/iflytek/Kernel_OpenSource/tree/android_9_uboot_UD710_T10) / [android_9_kernel_UD710_T10](https://github.com/iflytek/Kernel_OpenSource/tree/android_9_kernel_UD710_T10) | T10 | MOCORDROID9.0_Trunk_19B_ROC1_ORCA_W20.51.4 |
+| [android_9_uboot_UD710_T20](https://github.com/iflytek/Kernel_OpenSource/tree/android_9_uboot_UD710_T20) / [android_9_kernel_UD710_T20](https://github.com/iflytek/Kernel_OpenSource/tree/android_9_kernel_UD710_T20) | T20, Lumie 10 | MOCORDROID9.0_Trunk_19B_ROC1_ORCA_W21.30.4 |
+| [android_12_uboot_RK3588S](https://github.com/iflytek/Kernel_OpenSource/tree/android_12_uboot_RK3588S) / [android_12_kernel_RK3588S](https://github.com/iflytek/Kernel_OpenSource/tree/android_12_kernel_RK3588S) | T20 Pro, T30 Pro | android-12.0-mid-rkr10 |
 
 ## How to Get the Source Code
 
