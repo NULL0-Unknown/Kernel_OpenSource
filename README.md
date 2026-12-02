@@ -37,7 +37,8 @@ Platform: UNISOC UD710
    Or download a branch archive directly from the branch page
    (**Code → Download ZIP**).
 
-> **Note:** If your device model is not listed in the table above, please
+> **Note:** Source code for other device models will be open-sourced
+> gradually. If your device model is not listed in the table above, please
 > [open an issue](https://github.com/iflytek/Kernel_OpenSource/issues/new)
 > and we will publish the corresponding source.
 
